@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1705523388 source:a:\c++\cinci_in_linie\main.cpp
+	<iostream>
+	<graphics.h>
+	<winbgim.h>
+	<cstring>
+	<fstream>
+	<windows.h>
+	<mmsystem.h>
+
+1705525501 source:c:\users\andre\onedrive\desktop\wetransfer_cinci_in_linie_2024-01-17_2040\cinci_in_linie\main.cpp
+	<iostream>
+	<graphics.h>
+	<winbgim.h>
+	<cstring>
+	<fstream>
+	<windows.h>
+	<mmsystem.h>
+
